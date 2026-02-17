@@ -1,10 +1,10 @@
-import sys
-from PySide6.QtWidgets import QApplication
-from ui.app import OptimizerApp
+from core.controller import ApplicationController
 
-app = QApplication(sys.argv)
 
-window = OptimizerApp()
-window.show()
+def main():
+    controller = ApplicationController()
+    controller.run_analysis("test.mod")
 
-sys.exit(app.exec())
+
+if __name__ == "__main__":
+    main()

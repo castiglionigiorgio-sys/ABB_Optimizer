@@ -1,14 +1,15 @@
-# Virtual environment
+# Python virtual environment
 venv/
 .env/
 
 # Python cache
 __pycache__/
 *.pyc
+*.pyo
 
 # VS Code
 .vscode/
 
 # OS
-.DS_Store
 Thumbs.db
+.DS_Store
